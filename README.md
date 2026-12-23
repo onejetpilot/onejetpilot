@@ -48,6 +48,16 @@
 *Все вакансии и компании на скриншоте вымышлены.*
 </details>
 
+### Infra — локальный стенд для инженерии данных
+[Репозиторий проекта](https://github.com/onejetpilot/infra)
+
+> Учебная среда для работы с распределёнными хранилищами, пакетной и потоковой обработкой данных. Сервисы запускаются в Docker Compose и доступны из JupyterLab.
+
+- **Хранение и обработка.** Данные хранятся в HDFS. Hive даёт доступ к ним через SQL, а Spark распределяет вычисления между двумя рабочими узлами.
+- **Потоковые задачи.** Airflow по расписанию запускает отправку и чтение сообщений в Kafka.
+- **Развёртывание.** Скрипты PowerShell настраивают стенд, загружают учебные данные и проверяют работу сервисов.
+- **Стек** · Docker Compose · Hadoop · Hive · Spark · Greenplum / Cloudberry · ClickHouse · Kafka · Airflow · PostgreSQL · JupyterLab
+
 ### Data Engineer Interview Bot с аналитическим event pipeline
 https://github.com/onejetpilot/de-bot
 
