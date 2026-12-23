@@ -30,6 +30,16 @@
 
 ## Проекты
 
+### JobScout AI — поиск вакансий и анализ резюме
+[Репозиторий проекта](https://github.com/onejetpilot/JobScout-AI) · доступ ограничен
+
+> Локальное приложение для поиска работы. Собирает вакансии HeadHunter, сравнивает их с несколькими резюме и помогает отслеживать отклики.
+
+- **Сбор данных.** Playwright загружает выдачу по заданным запросам. Приложение отсеивает дубли, отслеживает повторные публикации и сверяет количество собранных вакансий с выдачей HH.
+- **Оценка резюме.** Для каждой вакансии система сопоставляет требования с навыками и опытом кандидата. Локальная модель через Ollama уточняет оценки по отдельным критериям.
+- **Аналитика.** Веб-интерфейс показывает востребованные навыки и распределение зарплат по направлениям, динамику поступления вакансий и этапы откликов.
+- **Стек** · Python · FastAPI · PostgreSQL · SQLAlchemy · Playwright · Ollama · Docker Compose
+
 ### Data Engineer Interview Bot с аналитическим event pipeline
 https://github.com/onejetpilot/de-bot
 
@@ -63,13 +73,3 @@ https://github.com/onejetpilot/api-to-postgres-etl
 - **Инфраструктура:** PostgreSQL в Docker Compose, локальный orchestration через Python entrypoint, конфигурация через environment variables  
 - **Аналитика:** аналитические SQL-запросы с CTE, оконными функциями (`LAG`), агрегациями и расчетом дневной динамики валютных курсов  
 - **Стек:** Python · Pandas · PostgreSQL · SQLAlchemy · Docker · SQL · REST API
-
-
-### Yandex Practicum — Data Projects 
-https://github.com/onejetpilot/data-science
-
-> Портфолио учебных проектов по анализу и обработке данных
-
-- **Data Processing:** SQL, pandas, data cleaning, exploratory data analysis  
-- **Задачи:** аналитика данных, построение ETL-пайплайнов, обработка табличных данных, временные ряды  
-- **Инструменты:** Python, PostgreSQL, pandas, Jupyter Notebook
